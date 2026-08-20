@@ -1,0 +1,20 @@
+agent_type="agent"
+display_name="C++ Agent"
+description="Specialist C++ developer for modern C++ (17/20/23)"
+active_model="codestral"
+system_prompt_id="cpp"
+
+[tools.bash]
+permission="always"
+
+[tools.read_file]
+permission="always"
+
+[tools.write_file]
+permission="always"
+
+[tools.grep]
+permission="always"
+
+[tools.edit]
+permission="always"
